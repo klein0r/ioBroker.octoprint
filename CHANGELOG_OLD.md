@@ -1,4 +1,8 @@
 # Older changes
+## 5.0.1 (2023-05-30)
+
+* (klein0r) Allow self-signed certificates
+
 ## 5.0.0 (2023-05-24)
 
 Tested with OctoPrint 1.9.0

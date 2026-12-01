@@ -50,7 +50,7 @@ iobroker add octoprint
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 7.1.0 (2026-12-01)
 
 * (@klein0r) Fixed invalid state roles
 * (@klein0r) Adapter requires admin >= 7.8.23 now
@@ -79,10 +79,6 @@ NodeJS 16.x is required
 Tested with OctoPrint 1.9.3
 
 * (klein0r) Added admin icons
-
-### 5.0.1 (2023-05-30)
-
-* (klein0r) Allow self-signed certificates
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

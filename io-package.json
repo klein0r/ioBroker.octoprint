@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "octoprint",
-    "version": "7.0.0",
+    "version": "7.1.0",
     "news": {
+      "7.1.0": {
+        "en": "Fixed invalid state roles\nAdapter requires admin >= 7.8.23 now",
+        "de": "Ungültige Staatsrollen behoben\nAdapter benötigt jetzt admin >= 7.8.23",
+        "ru": "Исправлены недействительные роли штатов\nДля адаптера теперь требуется администратор >= 7.8.23",
+        "pt": "Funções estaduais inválidas\nAdapter exige admin >= 7.8.23 agora",
+        "nl": "Ongeldige statusrollen opgelost\nAdapter vereist nu admin >= 7.8.23",
+        "fr": "Rôles d'État invalides corrigés\nAdapter nécessite admin >= 7.8.23",
+        "it": "Ruoli fissi non validi\nAdapter richiede admin >= 7.8.23 ora",
+        "es": "Se corrigieron roles estatales\nEl adaptador necesita admin >= 7.8.23 ahora",
+        "pl": "Naprawiono nieprawidłowe role stanu\nAdapter wymaga administratora >= 7.8.23 teraz",
+        "uk": "Виправлені недійсні ролі стану\nАдаптер вимагає адміністратора >= 7.8.23 зараз",
+        "zh-cn": "修复了无效的状态角色\n适配器现在需要管理员 >= 7.8.23"
+      },
       "7.0.0": {
         "en": "Adapter requires node.js >= 22 now\nUpdated dependencies\nadmin 7.6.20 and js-controller 6.0.11 (or later) are required",
         "de": "Adapter benötigt node.js >= 22 jetzt\nAktualisierte Abhängigkeiten\nadmin 7.6.20 und js-controller 6.0.11 (oder später) sind erforderlich",
@@ -80,19 +93,6 @@
         "pl": "Testy w wersji 1.9.0\n\n* Removed binary states (deprecated) (ang.)\n* Zautomatyzowane certyfikaty\nJęzyk ukraiński",
         "uk": "Випробувано з OctoPrint 1.9.0\n\n* Вилучені двійкові стани (викрадені)\n* Дозволені сертифікати\n* Додано українську мову",
         "zh-cn": "与Octo Print1.9.0进行试验。\n\n* 卸任本州(提名)\n* 允许自发证书\n* 增加乌克兰语"
-      },
-      "4.1.0": {
-        "en": "Tested with OctoPrint 1.8.6\n\n* Dropped Admin 5 support\n* Added Ukrainian language",
-        "de": "Getestet mit OctoPrint 1.8.6\n\n* Dropped Admin 5 Unterstützung\n* Hinzugefügt Ukrainische Sprache",
-        "ru": "Проверено с OctoPrint 1.8.6\n\n* Dropped Admin 5 поддержка\n* Добавлен украинский язык",
-        "pt": "Testado com OctoPrint 1.8.6\n\n* Suporte de Admin 5 Dropped\n* Adicionado idioma ucraniano",
-        "nl": "Vertaling:\n\n♪ Dropped Admin 5 support\n♪ Added Oekraïense taal",
-        "fr": "Testé avec OctoPrint 1.8.6\n\n* Soutien Dropped Admin 5\n* Ajout de la langue ukrainienne",
-        "it": "Testato con OctoPrint 1.8.6\n\n* Sostegno di amministrazione goccia 5\n* Aggiunto lingua ucraina",
-        "es": "Probada con OctoPrint 1.8.6\n\n* Soporte de Admin 5\n* Lenguado ucraniano añadido",
-        "pl": "Testy w wersji 1.8.6\n\n* Dropped Admin 5 support\nJęzyk ukraiński",
-        "uk": "Випробувано з OctoPrint 1.8.6\n\n* Підтримка Dropped Admin 5\n* Додано українську мову",
-        "zh-cn": "与Octo Print的试验1.8.6\n\n* Dro Admin 5支助\n* 增加乌克兰语"
       }
     },
     "titleLang": {
