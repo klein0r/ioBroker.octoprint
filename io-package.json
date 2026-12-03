@@ -491,7 +491,7 @@
           "zh-cn": "执行系统命令"
         },
         "type": "string",
-        "role": "command",
+        "role": "text",
         "read": false,
         "write": true
       },
@@ -536,7 +536,7 @@
         },
         "type": "number",
         "role": "level",
-        "read": false,
+        "read": true,
         "write": true,
         "def": 0
       },
@@ -561,7 +561,7 @@
         },
         "type": "number",
         "role": "level",
-        "read": false,
+        "read": true,
         "write": true,
         "def": 0
       },
@@ -586,7 +586,7 @@
         },
         "type": "number",
         "role": "level",
-        "read": false,
+        "read": true,
         "write": true,
         "def": 0
       },
