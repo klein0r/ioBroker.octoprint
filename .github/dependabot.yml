@@ -12,6 +12,10 @@ updates:
       timezone: 'Europe/Berlin'
       cronjob: '21 2 7 * *'
     open-pull-requests-limit: 15
+    groups:
+      github-actions:
+        patterns:
+          - '*'
 
   - package-ecosystem: 'npm'
     directory: '/'
@@ -29,3 +33,13 @@ updates:
           - 'version-update:semver-major'
     cooldown:
       default-days: 7
+    groups:
+      development-dependencies:
+        dependency-type: 'development'
+        update-types:
+          - 'minor'
+          - 'patch'
+      production-patches:
+        dependency-type: 'production'
+        update-types:
+          - 'patch'
